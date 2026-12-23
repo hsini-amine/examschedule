@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Donnees locales creees par l interface web
+webapp_data/

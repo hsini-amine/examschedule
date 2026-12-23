@@ -1,0 +1,16 @@
+id,nom,groupe,effectif,duree,difficulte
+M01,Algorithmique 1,G1,122,120,2
+M02,Analyse mathématique,G1,125,180,3
+M03,Architecture des ordinateurs,G1,118,120,2
+M04,Anglais scientifique,G1,110,90,1
+M05,Structures de données,G2,92,150,3
+M06,Probabilités et statistiques,G2,90,120,3
+M07,Bases de données,G2,88,120,2
+M08,Systèmes d'exploitation,G2,85,180,2
+M09,Théorie des graphes,G3,64,150,3
+M10,Génie logiciel,G3,60,120,1
+M11,Réseaux informatiques,G3,62,120,2
+M12,Compilation,G3,58,180,3
+M13,Optimisation combinatoire,G4,38,180,3
+M14,Programmation linéaire,G4,36,120,2
+M15,Apprentissage automatique,G4,35,150,2

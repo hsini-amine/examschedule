@@ -1,0 +1,164 @@
+{
+  "seed": 42,
+  "ga_params": {
+    "pop_size": 100,
+    "n_generations": 500,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.1,
+    "tournament_k": 3,
+    "elite_size": 2,
+    "patience": 200
+  },
+  "ga": {
+    "generations": 280,
+    "evaluations": 27540,
+    "time_s": 19.41526940000017,
+    "first_gen_hard0": 8
+  },
+  "initial": {
+    "h_student": 1,
+    "h_room": 0,
+    "h_capacity": 5,
+    "h_duration": 1,
+    "s_consecutive": 3,
+    "s_balance": 8.0,
+    "s_difficult": 0,
+    "s_gap": 14,
+    "hard": 7,
+    "conflicts": 3,
+    "soft": 22.0,
+    "cost": 7520.0
+  },
+  "final": {
+    "h_student": 0,
+    "h_room": 0,
+    "h_capacity": 0,
+    "h_duration": 0,
+    "s_consecutive": 0,
+    "s_balance": 0.0,
+    "s_difficult": 0,
+    "s_gap": 1,
+    "hard": 0,
+    "conflicts": 0,
+    "soft": 1.0,
+    "cost": 10.0
+  },
+  "greedy": {
+    "h_student": 0,
+    "h_room": 0,
+    "h_capacity": 0,
+    "h_duration": 0,
+    "s_consecutive": 8,
+    "s_balance": 18.0,
+    "s_difficult": 1,
+    "s_gap": 0,
+    "hard": 0,
+    "conflicts": 8,
+    "soft": 19.0,
+    "cost": 990.0
+  },
+  "random_search": {
+    "h_student": 0,
+    "h_room": 0,
+    "h_capacity": 3,
+    "h_duration": 1,
+    "s_consecutive": 0,
+    "s_balance": 2.0,
+    "s_difficult": 0,
+    "s_gap": 13,
+    "hard": 4,
+    "conflicts": 0,
+    "soft": 15.0,
+    "cost": 4150.0
+  },
+  "random_single": {
+    "h_student": 1,
+    "h_room": 2,
+    "h_capacity": 9,
+    "h_duration": 3,
+    "s_consecutive": 2,
+    "s_balance": 6.0,
+    "s_difficult": 0,
+    "s_gap": 10,
+    "hard": 15,
+    "conflicts": 2,
+    "soft": 16.0,
+    "cost": 15360.0
+  },
+  "hard_checks": [
+    {
+      "contrainte": "H1 Un groupe = au plus 1 examen par créneau",
+      "verifications": 60,
+      "respectees": 60,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "H2 Une salle = au plus 1 examen par créneau",
+      "verifications": 90,
+      "respectees": 90,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "H3 Effectif <= capacité de la salle",
+      "verifications": 15,
+      "respectees": 15,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "H4 Durée examen <= durée du créneau",
+      "verifications": 15,
+      "respectees": 15,
+      "statut": "OK"
+    }
+  ],
+  "soft_checks": [
+    {
+      "contrainte": "S1 Pas d'examens consécutifs (groupe)",
+      "verifications": 40,
+      "respectees": 40,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "S2 Charge journalière équilibrée",
+      "verifications": 5,
+      "respectees": 5,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "S3 Au plus 1 examen difficile / jour / groupe",
+      "verifications": 20,
+      "respectees": 20,
+      "statut": "OK"
+    },
+    {
+      "contrainte": "S4 Attente <= 3 créneaux",
+      "verifications": 11,
+      "respectees": 10,
+      "statut": "partiel"
+    }
+  ],
+  "robustness": [
+    {
+      "Méthode": "Algorithme génétique",
+      "cout_moyen": 6.0,
+      "ecart_type": 9.660917830792958,
+      "cout_min": 0.0,
+      "cout_max": 20.0,
+      "taux_H0": 1.0,
+      "taux_optimum": 0.7,
+      "temps_moyen": 3.3955227299999935,
+      "evaluations_moy": 13643.6
+    },
+    {
+      "Méthode": "Recherche aléatoire",
+      "cout_moyen": 5178.0,
+      "ecart_type": 578.8263988451114,
+      "cout_min": 4130.0,
+      "cout_max": 6110.0,
+      "taux_H0": 0.0,
+      "taux_optimum": 0.0,
+      "temps_moyen": 3.4234393199999658,
+      "evaluations_moy": 13643.6
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Jour,Créneau,Horaire,Code,Matière,Groupe,Effectif,Salle,Capacité,Durée (min),Créneau (min),Difficulté
+Lundi,C1,08:00-10:00,M08,Systèmes d'exploitation,L2 Informatique,85,Amphi A,130,180,120,★★
+Lundi,C2,10:30-13:00,M06,Probabilités et statistiques,L2 Informatique,90,Salle 102,60,120,150,★★★
+Lundi,C3,14:00-17:00,M12,Compilation,L3 Informatique,58,Salle 101,70,180,180,★★★
+Lundi,C3,14:00-17:00,M13,Optimisation combinatoire,M1 Recherche Opérationnelle,38,Amphi A,130,180,180,★★★
+Mardi,C2,10:30-13:00,M15,Apprentissage automatique,M1 Recherche Opérationnelle,35,Amphi A,130,150,150,★★
+Mardi,C3,14:00-17:00,M11,Réseaux informatiques,L3 Informatique,62,Amphi A,130,120,180,★★
+Mercredi,C2,10:30-13:00,M09,Théorie des graphes,L3 Informatique,64,Amphi B,100,150,150,★★★
+Mercredi,C3,14:00-17:00,M10,Génie logiciel,L3 Informatique,60,Salle 102,60,120,180,★
+Jeudi,C3,14:00-17:00,M02,Analyse mathématique,L1 Informatique,125,Salle TD2,30,180,180,★★★
+Vendredi,C1,08:00-10:00,M03,Architecture des ordinateurs,L1 Informatique,118,Amphi A,130,120,120,★★
+Vendredi,C1,08:00-10:00,M04,Anglais scientifique,L1 Informatique,110,Salle TD2,30,90,120,★
+Vendredi,C1,08:00-10:00,M14,Programmation linéaire,M1 Recherche Opérationnelle,36,Salle 102,60,120,120,★★
+Vendredi,C2,10:30-13:00,M07,Bases de données,L2 Informatique,88,Amphi A,130,120,150,★★
+Vendredi,C3,14:00-17:00,M01,Algorithmique 1,L1 Informatique,122,Amphi B,100,120,180,★★
+Vendredi,C3,14:00-17:00,M05,Structures de données,L2 Informatique,92,Salle TD2,30,150,180,★★★
